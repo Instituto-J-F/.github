@@ -34,7 +34,7 @@ O uso de ferramentas de IA (como o GitHub Copilot) segue as regras definidas por
 
 Se você presenciar ou sofrer qualquer violação:
 
-1. Avise um **instrutor** ou a **equipe de TI**, pessoalmente ou pelo e-mail **[conduta@institutojef.org.br]**
+1. Avise um **instrutor** ou a **equipe de TI**, pessoalmente ou pelo e-mail **ditec@institutojef.org.br**
 2. Você também pode usar o botão **"Report content"** do próprio GitHub
 
 Todas as denúncias são tratadas com **sigilo**. Ninguém sofrerá retaliação por denunciar de boa-fé. Casos que envolvam a segurança de menores serão comunicados aos responsáveis legais e, quando necessário, às autoridades competentes.

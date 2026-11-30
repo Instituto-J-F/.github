@@ -3,7 +3,7 @@
 | Preciso de... | Onde pedir |
 |---|---|
 | Ajuda com uma atividade ou com o código | Seu **instrutor**, ou a aba **Discussions** da turma |
-| Acesso a um repositório ou equipe | Equipe de TI: **[ti@institutojef.org.br]** |
+| Acesso a um repositório ou equipe | Equipe de TI: **ditec@institutojef.org.br** |
 | Problema de login ou conta | Equipe de TI. O login é feito pela conta Microsoft do Instituto |
 | Reportar comportamento inadequado | Veja o [Código de Conduta](CODE_OF_CONDUCT.md#como-denunciar) |
 | Reportar vulnerabilidade | Veja o [SECURITY.md](SECURITY.md) |

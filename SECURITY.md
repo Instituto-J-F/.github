@@ -7,7 +7,7 @@
 Use uma destas opções:
 
 1. **GitHub Private Vulnerability Reporting**: na aba **Security** do repositório, clique em **"Report a vulnerability"**
-2. E-mail: **[seguranca@institutojef.org.br]**
+2. E-mail: **ditec@institutojef.org.br**
 
 Inclua no relato:
 
@@ -26,7 +26,7 @@ Inclua no relato:
 
 ## Dados pessoais
 
-Se a vulnerabilidade expuser **dados pessoais** (principalmente de alunos), o caso também será tratado pelo Encarregado de Dados (DPO) do Instituto, conforme a LGPD: **[dpo@institutojef.org.br]**.
+Se a vulnerabilidade expuser **dados pessoais** (principalmente de alunos), o caso também será tratado pelo Encarregado de Dados (DPO) do Instituto, conforme a LGPD: **ditec@institutojef.org.br**.
 
 ## Alunos
 
